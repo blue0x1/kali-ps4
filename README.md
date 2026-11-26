@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/platform-PS4-003791?logo=playstation&logoColor=white" alt="Platform: PS4">
   <img src="https://img.shields.io/badge/Kali-Linux-557C94?logo=kalilinux&logoColor=white" alt="Kali Linux">
   <img src="https://img.shields.io/badge/desktop-XFCE-2284F2?logo=xfce&logoColor=white" alt="Desktop: XFCE">
-  <img src="https://img.shields.io/badge/tested-PS4%20Pro%20%7C%20FW%2014.00-2ea043" alt="Tested: PS4 Pro, firmware 14.00">
+  <a href="https://github.com/blue0x1/kali-ps4/releases"><img src="https://img.shields.io/github/downloads/blue0x1/kali-ps4/total?label=downloads" alt="Downloads"></a>
   <a href="https://github.com/blue0x1/kali-ps4/stargazers"><img src="https://img.shields.io/github/stars/blue0x1/kali-ps4?style=flat" alt="Stars"></a>
 </p>
 
